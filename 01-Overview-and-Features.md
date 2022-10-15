@@ -4,7 +4,7 @@ The [TM1638 Display module](https://amzn.to/3EqqTIp) is an eight digit, 7-segmen
 
 A full parts list, wiring details and more can be found at [Resinchem Tech Blog](https://resinchemtech.blogspot.com/2022/10/tm1638.html).
 
-A YouTube video of the build and library use (vs. ESPHome): ** UPDATE ** [TM1638 Display with ESPHome and MQTT for Home Assistant](https://youtu.be/OtVdY95vwDY)
+A YouTube video of the build and library use (vs. ESPHome): [TM1638 Display with ESPHome and MQTT for Home Assistant](https://youtu.be/OtVdY95vwDY)
 
 ## Key Features:
 * MQTT commands to display up to eight chars, or individual characters
