@@ -2,7 +2,7 @@
 
 When the controller first boots, it will briefly flash an 'update' message.
 
-![upload_small](https://user-images.githubusercontent.com/55962781/195708739-9698c45f-5634-48aa-90f3-03d2e3427fc9.png)
+![upload_03](https://user-images.githubusercontent.com/55962781/195985753-d9323c57-6d1f-4c20-962f-1f194747691a.jpg)
 
 This is normal and doesn't mean that an update is occuring or is needed.  To enable the mDNS for OTA updates, the module must briefly enter the update mode.  This should only last a couple of seconds, then the display will switch to the default mode as defined in Settings.https
 
