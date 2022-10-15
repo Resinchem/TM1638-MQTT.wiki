@@ -8,7 +8,7 @@ A YouTube video of the build and library use (vs. ESPHome): ** UPDATE ** [TM1638
 
 ## Key Features:
 * MQTT commands to display up to eight chars, or individual characters
-* MQTT commands to individually control each LED
+* MQTT commands to individually control (and optionally blink) each LED
 * Built-in clock and date modes as examples
 * Supports over-the-air (OTA) updates - after initial installation
 * Button presses can be used locally or will return values via MQTT for automation use
