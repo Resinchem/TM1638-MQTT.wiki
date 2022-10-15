@@ -13,7 +13,7 @@ Listed below are the original MQTT topics available for use.  There may be addit
  ```MQTT_TOPIC_SUB/displaychar```|n, c|Display a single character at position 'n'
  ```MQTT_TOPIC_SUB/displaychardot```|n, c|Displays a single character with decimal dot at position 'n'
  ```MQTT_TOPIC_SUB/setled```|nn|Turn individual LED on or off. First number indicates LED position, second number indicate on (1) or off (0). Use '99' to turn on all LEDs or '00' to turn all off
- ```MQTT_TOPIC_SUB/setleds```|nnnnnnnn| Send an eight character string where 0 indicates LED off and 1 indicates LED on.  Example:  Turn on LEDs 3 and 7 send payload: '00100010'.  Sending all '1's will turn all LEDs on (same as setled with payload of 99) and all '0's will turn them all off (same as setled with payload of 00)
+ ```MQTT_TOPIC_SUB/setleds```|nnnnnnnn| **Release 0.51+**: Send an eight character string where 0 indicates LED off and 1 indicates LED on.  Example:  Turn on LEDs 3 and 7 send payload: '00100010'.  Sending all '1's will turn all LEDs on (same as setled with payload of 99) and all '0's will turn them all off (same as setled with payload of 00)
  ```MQTT_TOPIC_SUB/hatime```|hh:mm|Display the time as 12-hour w A/P.  Payload should be in 24-hour military time
  ```MQTT_TOPIC_SUB/hadate```|yyy-mm-dd|Display the date as a 3-character month and one or two digit day (e.g. Dec 25)
  
