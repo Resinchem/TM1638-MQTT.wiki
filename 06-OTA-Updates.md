@@ -26,7 +26,7 @@ If you do not see the controller IP address listed under network ports, see the 
 
 If connected to your controller, the TM1638 will also indicate that it is ready to accept an upload by displaying ```upload``` on the display:
 
-![upload_small](https://user-images.githubusercontent.com/55962781/195747155-7e9e7551-82bb-44ca-a53e-97dc3ccd17c1.png)
+![upload_03](https://user-images.githubusercontent.com/55962781/195985753-d9323c57-6d1f-4c20-962f-1f194747691a.jpg)
 
 - Click the Upload button in the Arduino IDE to upload your new file.  If a successful connection is made, the output window of the IDE should show Uploading..........
 - After the upload completes, the controller will automatically reboot and execute your new code.
