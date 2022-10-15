@@ -39,6 +39,7 @@ SETTING/Example | Valid Values/Purpose
 ```default_brightness = 5;```|Default brightness at boot. Valid values are 0 -7
 ```displayMode = 1;```|default mode at boot. 0 = none/updates via MQTT, 1 = clock, 2 = date
 ```showAlerts = false;```|Used if you implement flashing LED alerts (future planned feature)
+```blinkInterval = 1000;```|**v0.52+** Specifies the time the LEDs are on and off when blinking, in milliseconds
 
 **Detailed settings descriptions**
 
@@ -83,3 +84,6 @@ The TM1638 has 8 levels of brightness for the 7-segment display and LEDs, from 0
 
 *```showAlerts```
 This is included for future development where you can use MQTT to flash or blink the LEDs.  It is currently unused. 
+
+*```blinkInterval```
+**Available in release 0.52 and later**. Controls how long the lights are on and off when set to blink.  Value is in milliseconds.  If value is set to 1000, LEDs will be on for one second, off for one second and then repeat.  It is recommended that you do not set this value lower than 500.
