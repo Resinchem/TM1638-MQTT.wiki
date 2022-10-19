@@ -1,7 +1,7 @@
 # Overview and Features
 ![TM1638_03](https://user-images.githubusercontent.com/55962781/195481992-7a453c60-2deb-4d63-891b-a529773e5e5c.jpg)
 
-The [TM1638 Display module](https://amzn.to/3EqqTIp) is an eight digit, 7-segment display with eight independent LED indicators and eight independent push buttons.  It needs only three wires for complete control, meaning one 3 GPIO pins are needed from your microcontroller.  While the module will work with many different microcontrollers, such as Arduino boards, Raspberry Pi, etc.  This library is designed to work with the ESP8266, like the [Wemos D1 Mini](https://amzn.to/3MkOrA5). If you wish to use an ESP32, some of the libraries in the sketch will also need to be updated.
+The [TM1638 Display module](https://amzn.to/3EqqTIp) is an eight digit, 7-segment display with eight independent LED indicators and eight independent push buttons.  It needs only three wires for complete control, meaning only 3 GPIO pins are needed from your microcontroller.  While the module will work with many different microcontrollers, such as Arduino boards, Raspberry Pi, etc.  This library is designed to work with the ESP8266, like the [Wemos D1 Mini](https://amzn.to/3MkOrA5). If you wish to use an ESP32, some of the libraries in the sketch will also need to be updated.
 
 A full parts list, wiring details and more can be found at [Resinchem Tech Blog](https://resinchemtech.blogspot.com/2022/10/tm1638.html).
 
