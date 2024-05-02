@@ -6,7 +6,7 @@ Listed below are the original MQTT topics available for use.  There may be addit
  TOPIC | PAYLOAD | NOTES
  --------|----------|-------
  ```MQTT_TOPIC_SUB/mode```|0 - 2|Sets the active display mode (you can add your additional own modes if desired)
- ```MQTT_TOPIC_SUB/brightness```|0 - 7|Enables or disables auto-blinking (automotion must be on for this to be enabled)
+ ```MQTT_TOPIC_SUB/brightness```|0 - 7|Set the brightness of the display
  ```MQTT_TOPIC_SUB/cleardisplay```|1|Clear the 7-segment display
  ```MQTT_TOPIC_SUB/reset```|1|Clears the 7-segment display and turns off all LEDs
  ```MQTT_TOPIC_SUB/displaytext```|'cccccccc'|Display any combination of letters and numbers. Text will be left justified.  You can include spaces.  If you include a decimal, the dot for that segment will be enabled.
